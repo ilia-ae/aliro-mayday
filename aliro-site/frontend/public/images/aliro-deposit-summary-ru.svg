@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="800" viewBox="0 0 1000 800" role="img" aria-labelledby="title description">
-<title id="title">Депонирование исходников</title><desc id="description">15 октября 2026 · 2 396 файлов. Mayday / Ilia Arestov. DigiCert + FreeTSA. Bitcoin: подтверждение ожидается.</desc>
+<title id="title">Депонирование исходников</title><desc id="description">15 октября 2026 · 2 396 файлов. Mayday / Ilia Arestov. DigiCert + FreeTSA. Bitcoin · блок 971575.</desc>
 <defs><linearGradient id="paper" x2="1" y2="1"><stop stop-color="#fff9ed"/><stop offset="1" stop-color="#ffe9b7"/></linearGradient></defs>
 <style>text{font-family:Arial,Helvetica,sans-serif}.label{fill:#685831;font-size:20px;letter-spacing:2px}.value{fill:#201e19;font-size:32px;font-weight:600}</style>
 <rect width="1000" height="800" rx="28" fill="url(#paper)"/>
@@ -12,7 +12,7 @@
 <line x1="64" x2="936" y1="451" y2="451" stroke="#ddbb71"/>
 <text x="64" y="492" class="label">ПРОВЕРЕННЫЕ ВРЕМЕННЫЕ МЕТКИ</text>
 <text x="64" y="532" class="value">DigiCert + FreeTSA · 15.10.2026</text>
-<text x="64" y="574" fill="#685831" font-size="25">Bitcoin: подтверждение ожидается</text>
+<text x="64" y="574" fill="#685831" font-size="25">Bitcoin · блок 971575</text>
 <text x="64" y="625" class="label">SHA-256</text>
 <g fill="#201e19" font-family="monospace" font-size="22"><text x="64" y="658">9f51d5b701905d34c7a22910c80c2950</text><text x="64" y="687">451cfa3cf9402e8485947b90ff13af2c</text></g>
 <text x="64" y="741" fill="#685831" font-size="22">Карточка снимка · оригиналы в пакете подтверждений</text>

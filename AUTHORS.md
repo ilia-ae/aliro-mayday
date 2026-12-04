@@ -22,6 +22,4 @@ Our [deposit service](https://deposit.mayday.software/) supports file fingerprin
 and timestamp evidence. A timestamp concerns the existence and integrity of a
 specific snapshot; it does not by itself establish authorship or transfer rights
 in third-party material. The [15 October snapshot evidence](docs/provenance/2026-10-15/README.md)
-contains two verified RFC 3161 timestamps and three pending OpenTimestamps receipts.
-Its snapshot commit and verification limits are explicit; Bitcoin block
-confirmation and an author identity signature are not claimed.
+contains two verified RFC 3161 timestamps and the OpenTimestamps proof for Bitcoin block 971575. The package contains no separate author identity signature.

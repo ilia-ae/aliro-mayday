@@ -29,12 +29,11 @@
 
 ## Подтверждения снимка исходников
 
-**DigiCert + FreeTSA (RFC 3161): проверены.** Получены три квитанции
-OpenTimestamps; подтверждённый Bitcoin-блок пока не включён в опубликованный пакет.
+**DigiCert + FreeTSA (RFC 3161): проверены.** OpenTimestamps связывает манифест с [блоком Bitcoin 971575](https://blockstream.info/block/00000000000000000001e601c85661769129f3ef49e05f3546ed68f2dfca294b).
 Доказательства относятся к снимку [`24e218e`](https://github.com/ilia-ae/aliro-mayday/tree/24e218ef1ea83dafd47447e0393ddd5cd949ccaa)
 от 15 октября 2026 с подписью **Mayday / Ilia Arestov**.
 
-[Доказательства и проверка](docs/provenance/2026-10-15/README.ru.md) · [Скачать ZIP](https://aliro.mayday.software/proofs/aliro-snapshot-2026-10-15.zip) · [Манифест](docs/provenance/2026-10-15/authorship-manifest.json)
+[Доказательства и проверка](docs/provenance/2026-10-15/README.ru.md) · [Скачать ZIP](https://aliro.mayday.software/proofs/aliro-snapshot-2026-10-15-bitcoin.zip) · [Манифест](docs/provenance/2026-10-15/authorship-manifest.json)
 
 ## Проверенное состояние
 
@@ -74,6 +73,8 @@ OpenTimestamps; подтверждённый Bitcoin-блок пока не вк
 Подготовка provisioning и стенда V4_HUB/Fold7 описана
 [здесь](docs/samsung-bench-preparation-2026-10-14.ru.md). Выдача настоящего Wallet key
 ещё не подтверждена; проверка Fold7 отложена.
+
+На следующей стендовой проверке нужно увидеть **импульс 1 с и ход ригеля ROB-15324**, а затем получить реальное уведомление Telegram. См. [инструкцию для реле и уведомлений](docs/access-integrations.ru.md).
 
 ## Сборка и тесты
 

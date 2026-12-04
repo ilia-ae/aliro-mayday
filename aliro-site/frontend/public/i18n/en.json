@@ -455,7 +455,7 @@
             "title": "Source snapshot deposit",
             "snapshot": "15 October 2026 source snapshot",
             "verified": "Two independent services timestamped this snapshot. Their signatures and the file digest have been verified.",
-            "pending": "Requests were submitted. A verified Bitcoin block attestation is not yet included in this bundle.",
+            "bitcoin": "The snapshot manifest is anchored in block 971575, dated 15 October 2026 at 13:04:10 UTC. The ZIP includes the proof.",
             "scope": "The bundle lets you verify the date and integrity of this exact code version. It is not a separate copyright registration; third-party components retain their authors and licences.",
             "download": "Download the proofs",
             "verify": "How to verify independently",
@@ -465,7 +465,7 @@
             "archive_checksum": "ZIP checksum",
             "lede": "On 15 October 2026, we recorded an exact source snapshot and the Mayday / Ilia Arestov authorship statement using our deposit.mayday service.",
             "project": "About our deposit service",
-            "image_alt": "Aliro deposit summary: 15 October 2026, Mayday / Ilia Arestov, snapshot 24e218e, timestamps verified; Bitcoin attestation pending",
+            "image_alt": "Aliro deposit summary: 15 October 2026, Mayday / Ilia Arestov, snapshot 24e218e, timestamps verified; Bitcoin block 971575",
             "image_caption": "Snapshot summary. Original proofs are in the ZIP bundle."
         },
         "license_title": "Use and licensing",
@@ -630,7 +630,7 @@
     "status": {
         "title": "What we're building",
         "p1": "On 15 October 2026, the owner confirmed that the existing iPhone key works after the firmware update. The controller recorded three authenticated taps, zero failures and both locked and unlocked Matter states. The key and pairing were preserved.",
-        "p2": "Automated checks for access rights, revocation and persistence pass. Samsung Wallet on Fold 7, Google Wallet, a physical relay and Aliro BLE/UWB remain unverified.",
+        "p2": "Automated checks for access rights, revocation and persistence pass. Samsung Wallet on Fold 7, Google Wallet, a physical relay and Aliro BLE/UWB remain unverified.The next bench tests cover a 1-second relay pulse on ROB-15324 and Telegram delivery, rejection of a revoked test key after reboot while the existing iPhone key still works, and Fold 7 Wallet key issuance and an NFC tap through a V4_HUB setup.",
         "cta": "View code and implementation limits →"
     },
     "controller_ui": {

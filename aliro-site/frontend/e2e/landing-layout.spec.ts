@@ -55,7 +55,8 @@ for (const lang of ['en', 'ru']) {
         expect(xml).toContain('24e218e');
         expect(xml).toContain('9f51d5b701905d34c7a22910c80c2950');
         expect(xml).toContain('Mayday / Ilia Arestov');
-        await expect(evidence).toContainText('Bitcoin');
+        expect(xml).toContain('971575');
+        await expect(evidence).toContainText('971575');
         await expect(evidence).toContainText('DigiCert');
         const contact = page.locator('#contact');
         await expect(contact.locator('a[href="https://github.com/ilia-ae/aliro-mayday/issues"]')).toBeVisible();

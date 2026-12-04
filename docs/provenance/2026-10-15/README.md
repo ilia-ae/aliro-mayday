@@ -26,7 +26,7 @@ Controller keys, backups and private development history are not in this package
 | --- | --- |
 | DigiCert RFC 3161 | Signature, manifest digest and request nonce verified; 2026-10-15 12:14:06 UTC |
 | FreeTSA RFC 3161 | Signature, manifest digest and request nonce verified against its published certificates; 2026-10-15 12:14:07 UTC |
-| OpenTimestamps Alice, Bob and Finney | Three parseable calendar receipts for the same digest; **Bitcoin attestation pending** |
+| OpenTimestamps Alice, Bob and Finney | Original receipts included. The upgraded Alice receipt anchors the manifest in [Bitcoin block 971575](https://blockstream.info/block/00000000000000000001e601c85661769129f3ef49e05f3546ed68f2dfca294b) (2026-10-15 13:04:10 UTC) |
 | Identity signature | No GPG/other author identity signature is claimed |
 
 Verification also rejected modified manifest bytes. An additional Sectigo
@@ -69,17 +69,13 @@ openssl ts -verify -queryfile authorship-manifest.tsq \
   -CAfile freetsa-ca.pem -untrusted freetsa-tsa.pem
 ```
 
-For OpenTimestamps, inspect a receipt and later upgrade a working copy:
+On 4 December 2026 we recomputed the path from the manifest SHA-256 to the Merkle root and checked the header hash and proof of work. Blockstream and mempool.space returned the same header at height 971575. The [verification record](verification.json) includes its hash, timestamp and 80 header bytes. For independent verification using OpenTimestamps and a synced Bitcoin Core node, run the following commands.
 
 ```sh
-ots --no-cache info authorship-manifest.json.ots.alice
-cp authorship-manifest.json.ots.alice /tmp/aliro-authorship.ots
-ots --no-cache upgrade /tmp/aliro-authorship.ots
-ots --no-cache verify -f authorship-manifest.json /tmp/aliro-authorship.ots
+ots --no-cache info authorship-manifest.json.ots
+ots --no-cache verify -f authorship-manifest.json authorship-manifest.json.ots
 ```
 
-Use a configured Bitcoin verification backend for the final verification. A
-pending receipt or successful submission alone is not a verified Bitcoin block.
 Check the committed source manifest's SHA-256 against `authorship-manifest.json`
 and its individual file hashes against the identified snapshot when validating
 the source itself.

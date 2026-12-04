@@ -613,11 +613,11 @@ interface ComparisonRow {
                         </p>
                         <ul>
                             <li><strong>DigiCert + FreeTSA</strong> — {{ 'source.evidence.verified' | translate }}</li>
-                            <li><strong>OpenTimestamps / Bitcoin</strong> — {{ 'source.evidence.pending' | translate }}</li>
+                            <li><strong>OpenTimestamps / Bitcoin</strong> — {{ 'source.evidence.bitcoin' | translate }}</li>
                         </ul>
                         <p>{{ 'source.evidence.scope' | translate }}</p>
                         <p class="evidence-links">
-                            <a class="evidence-download" [attr.href]="sourceEvidenceBundleUrl" download="aliro-snapshot-2026-10-15.zip">
+                            <a class="evidence-download" [attr.href]="sourceEvidenceBundleUrl" download="aliro-snapshot-2026-10-15-bitcoin.zip">
                                 {{ 'source.evidence.download' | translate }} ↓
                             </a>
                             <a [attr.href]="sourceEvidenceUrl()" target="_blank" rel="noopener noreferrer">
@@ -2783,7 +2783,7 @@ export class LandingPage {
         `/images/aliro-deposit-summary-${this.language.lang()}.svg`
     );
     readonly sourceEvidenceSnapshotUrl = 'https://github.com/ilia-ae/aliro-mayday/tree/24e218ef1ea83dafd47447e0393ddd5cd949ccaa';
-    readonly sourceEvidenceBundleUrl = '/proofs/aliro-snapshot-2026-10-15.zip';
+    readonly sourceEvidenceBundleUrl = '/proofs/aliro-snapshot-2026-10-15-bitcoin.zip';
     readonly sourceEvidenceManifestDigest = '9f51d5b701905d34c7a22910c80c2950451cfa3cf9402e8485947b90ff13af2c';
     readonly sourceEvidenceManifestUrl = 'https://github.com/ilia-ae/aliro-mayday/blob/main/docs/provenance/2026-10-15/authorship-manifest.json';
     readonly sourceEvidenceRecordUrl = 'https://github.com/ilia-ae/aliro-mayday/blob/main/docs/provenance/2026-10-15/verification.json';

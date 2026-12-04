@@ -36,12 +36,11 @@ DoorLock, хранением в NVS и локальным управлением
 
 ## Подтверждения снимка исходников
 
-**DigiCert + FreeTSA (RFC 3161): проверены.** Получены три квитанции
-OpenTimestamps; подтверждённый Bitcoin-блок пока не включён в опубликованный пакет.
+**DigiCert + FreeTSA (RFC 3161): проверены.** OpenTimestamps связывает манифест с [блоком Bitcoin 971575](https://blockstream.info/block/00000000000000000001e601c85661769129f3ef49e05f3546ed68f2dfca294b).
 Доказательства относятся к снимку [`24e218e`](https://github.com/ilia-ae/aliro-mayday/tree/24e218ef1ea83dafd47447e0393ddd5cd949ccaa)
 от 15 октября 2026 с подписью **Mayday / Ilia Arestov**.
 
-[Доказательства и проверка](../docs/provenance/2026-10-15/README.ru.md) · [Скачать ZIP](https://aliro.mayday.software/proofs/aliro-snapshot-2026-10-15.zip) · [Манифест](../docs/provenance/2026-10-15/authorship-manifest.json)
+[Доказательства и проверка](../docs/provenance/2026-10-15/README.ru.md) · [Скачать ZIP](https://aliro.mayday.software/proofs/aliro-snapshot-2026-10-15-bitcoin.zip) · [Манифест](../docs/provenance/2026-10-15/authorship-manifest.json)
 
 ## Текущая реализация
 

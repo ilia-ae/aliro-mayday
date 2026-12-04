@@ -37,8 +37,7 @@ an origin/source/controller-ID checked browser-only bridge. No hardware is conne
 
 The source section separates code/documentation links from licensing. Its
 deposit card summarises the existing 15 October proof package and links to
-[deposit.mayday](https://deposit.mayday.software/). The original proof bytes and
-pending Bitcoin status are preserved. EN/RU summary SVGs are presentation assets.
+[deposit.mayday](https://deposit.mayday.software/). The updated package includes the original receipts and the proof for Bitcoin block 971575. EN/RU summary SVGs are presentation assets.
 
 The panel header identifies the controller. The ordinary UI uses its existing
 Reader ID and also receives the diagnostics view; simulation controls remain

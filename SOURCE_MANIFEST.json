@@ -20,11 +20,11 @@
     },
     {
       "path": "AUTHORS.md",
-      "sha256": "a9c975890471f7a5caafcd9fb07d443a7784e73f4180188fec4342d26c758b79"
+      "sha256": "adcd95d7becaf8312c0ffb9e6a98873a25b45543be441baf9a0029aebf08b0be"
     },
     {
       "path": "AUTHORS.ru.md",
-      "sha256": "4725c2e7791f592a3f1caeb6c734b7a78d1fe6b7627a7eba5b953fedc2cb8e8b"
+      "sha256": "b7b32228a70b96970d0735b0dee274d7fa1c327c44eb327a58dcf3490e0e8213"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -72,11 +72,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "9675aa7d1fe97c77ab19c52ef9fbfbce95909f6c95b87ce1ab2f65bd67f679d8"
+      "sha256": "c446a5bfb9edadda502ad80c7dac6728912d46e2ab7470b3ac9da8cab0f36ac9"
     },
     {
       "path": "README.ru.md",
-      "sha256": "f8e9ad9bd5c4966b53fe81cb5fa1ce5d4415195af7e7e06968443dbf87a59e5f"
+      "sha256": "b09aa83a8f839cc2bcb98147d458df38a5a83cdef453ecf837028ae8617aa310"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -100,11 +100,11 @@
     },
     {
       "path": "aliro-esp32/README.md",
-      "sha256": "3a9ae9e65ea02bd9478a294dc675085824f8bbeddd0e617839456ed3fa5f152e"
+      "sha256": "b56df9517cd4a7c0f52521d843240630bf6f19ee0c276343a3c3741ce1299c0e"
     },
     {
       "path": "aliro-esp32/README.ru.md",
-      "sha256": "b1ab4b285604f15365def708006ebcf356a1cb1bfec26c30a5fc39fa78d7642f"
+      "sha256": "6e03d09287ddd3607bf5853d50dba2fed5b015d1382c476d0d8d418d2d3d0e91"
     },
     {
       "path": "aliro-esp32/VERIFY_FIXES.md",
@@ -8528,11 +8528,11 @@
     },
     {
       "path": "aliro-site/README.md",
-      "sha256": "a3c506a09a0d5957cbcbe65c356e1878daf77441f3866c0604b4fefa9566bc5a"
+      "sha256": "9492876386d8a1d16ba668d69854e55a5a27c98d0e83a6f4d7df5ad28cb53939"
     },
     {
       "path": "aliro-site/README.ru.md",
-      "sha256": "fc417bf1ff0bea29cd3744a43db3b69ab98986535c2437e7beda836359b9ea51"
+      "sha256": "4c5cd09bc70310c9183b667e52ba67b3fbfbc5ed616db45739006fabbb763459"
     },
     {
       "path": "aliro-site/frontend/.gitignore",
@@ -8572,7 +8572,7 @@
     },
     {
       "path": "aliro-site/frontend/e2e/landing-layout.spec.ts",
-      "sha256": "44fe999c6728ff08f5a7537874df7634bc68f64f72c3174e5deacf5ceb2cf09e"
+      "sha256": "b765f411d4a6482f083f4ed3db786f95a624e482efe6d04c1fa41e3a864215b7"
     },
     {
       "path": "aliro-site/frontend/e2e/links.spec.ts",
@@ -8620,7 +8620,7 @@
     },
     {
       "path": "aliro-site/frontend/public/_headers",
-      "sha256": "b8bf9e32c20b6e0525507b45ad8925d75cb0d5d5dab89250e5da2733219e0ed8"
+      "sha256": "295c149c009e0080f33d4331ab208719c900f0db878742e228db76d8a477edcf"
     },
     {
       "path": "aliro-site/frontend/public/apple-touch-icon.png",
@@ -8632,11 +8632,11 @@
     },
     {
       "path": "aliro-site/frontend/public/i18n/en.json",
-      "sha256": "f1c4d32278dfc2809b2fe890908a7a1d7d08a824f28b6065f79ac3ed0a3710f5"
+      "sha256": "feb00fdf55bbf45280a9415ccad6ef30034d9ccbb7349ea5bdfe4572076a4227"
     },
     {
       "path": "aliro-site/frontend/public/i18n/ru.json",
-      "sha256": "53c6aeb244b1cb3c07b3830c45fa45fe80b9334400b06d03a8456984686d851a"
+      "sha256": "5d9aa94bf0582175afc57ca23032f77c8a192bd3be8a0031e31c6e7cccb7b189"
     },
     {
       "path": "aliro-site/frontend/public/icon-192.png",
@@ -8648,11 +8648,11 @@
     },
     {
       "path": "aliro-site/frontend/public/images/aliro-deposit-summary-en.svg",
-      "sha256": "ddc48ff233af447ff671b6e6f1fc83dd5b8bf8e7c776b3e19c8ecdf9b0137615"
+      "sha256": "e89b69fe5bb3f6093593e16db702efb16870dd62ecaa550bdd2b645e8be735d2"
     },
     {
       "path": "aliro-site/frontend/public/images/aliro-deposit-summary-ru.svg",
-      "sha256": "890c3a9fe0b1125cb01908d0a0599608db99a1908b77ca5bab3bad85964f370a"
+      "sha256": "27adff7dff241d98cab9d5ca1cecb0afdec5f0b8329b3314d5c3f24977ad8e92"
     },
     {
       "path": "aliro-site/frontend/public/images/aliro-relay.en.svg",
@@ -8711,6 +8711,14 @@
       "sha256": "c0733c865ee1b3b8763857a25cd5fa7a2df085779183d378ccbea7ef3af7a85f"
     },
     {
+      "path": "aliro-site/frontend/public/proofs/aliro-snapshot-2026-10-15-bitcoin.zip",
+      "sha256": "45006c75558384db6fb00b2af5bd471392c90c0335d7032e53d39422a76409b9"
+    },
+    {
+      "path": "aliro-site/frontend/public/proofs/aliro-snapshot-2026-10-15-bitcoin.zip.sha256",
+      "sha256": "6766ed2e253592f4b3a2b47b7ed4c379656a17e56c9b58053eb3c0b1939fc14e"
+    },
+    {
       "path": "aliro-site/frontend/public/proofs/aliro-snapshot-2026-10-15.zip",
       "sha256": "634ec80d18c48b5e14a3415a35c804a7423782c5e78e3fbebeac1b8e46aa661a"
     },
@@ -8756,7 +8764,7 @@
     },
     {
       "path": "aliro-site/frontend/src/app/pages/landing/landing.ts",
-      "sha256": "b43a7c628c9ebdcd8fbd43e4d9dddc445d31f31ecc51a06859d501c20947a446"
+      "sha256": "272cdcb2008aceddbbfcf44298f0995eb1f320f14a70a054a563ee4f09149a91"
     },
     {
       "path": "aliro-site/frontend/src/app/pages/landing/relay-shopping.ts",
@@ -9032,15 +9040,19 @@
     },
     {
       "path": "docs/provenance/2026-10-15/README.md",
-      "sha256": "55f5655484618ecda3b97729702d1e27f7cfebb5b641563ffcc0f50011856ca1"
+      "sha256": "e5330c9ca8dd98802340347b939909b5e0fff6121cc6a3bed756df7bf05eb3e1"
     },
     {
       "path": "docs/provenance/2026-10-15/README.ru.md",
-      "sha256": "b5d6691e683c8d5237d6e92feb01a49f92e737ee3d3811abb3df7c22edb972f3"
+      "sha256": "1d41a37d27b37638ca21258fb09d8ab55a56a42b23c9027f8db75d64bae774e2"
     },
     {
       "path": "docs/provenance/2026-10-15/authorship-manifest.json",
       "sha256": "9f51d5b701905d34c7a22910c80c2950451cfa3cf9402e8485947b90ff13af2c"
+    },
+    {
+      "path": "docs/provenance/2026-10-15/authorship-manifest.json.ots",
+      "sha256": "91c08e36a2b80cdb96e54bd8227d04ed56c1d7c0cca532b1b42a75389d297d19"
     },
     {
       "path": "docs/provenance/2026-10-15/authorship-manifest.json.ots.alice",
@@ -9076,7 +9088,7 @@
     },
     {
       "path": "docs/provenance/2026-10-15/verification.json",
-      "sha256": "991b2d86b65c3655d7cfdd14be5670aba8f30575798287f19e1bf5b70f58c9b9"
+      "sha256": "92bc1434da2bf82a5235be19c5e206eaa257d84815b2e3aa1120347077b7dd62"
     },
     {
       "path": "docs/public-source-review-2026-10-13.json",

@@ -25,14 +25,30 @@
       "bob",
       "finney"
     ],
-    "status": "pending_bitcoin_attestation",
+    "status": "verified_bitcoin_attestation",
     "detached_file_digest_binding_checked": true,
-    "bitcoin_block_verified": false
+    "bitcoin_block_verified": true,
+    "upgraded_from": "authorship-manifest.json.ots.alice",
+    "proof": "authorship-manifest.json.ots",
+    "block": {
+      "network": "Bitcoin mainnet",
+      "height": 971575,
+      "hash": "00000000000000000001e601c85661769129f3ef49e05f3546ed68f2dfca294b",
+      "header_time_utc": "2026-10-15T13:04:10Z",
+      "merkle_root": "d83c61d33d428f808136e3a875d0050b7b57beedcf08ac4891df685c7c0d161b",
+      "header_hex": "00c0f121fd7b728b4252e60b8e41f697dd0218c026c2f69bb395000000000000000000001b160d7c5c68df9148ac08cfedbe577b0b05d075a8e33681808f423dd3613cd84acfd06af01e02175741a041",
+      "checked_on": "2026-12-04",
+      "explorer_apis": [
+        "https://blockstream.info/api",
+        "https://mempool.space/api"
+      ],
+      "method": "Recomputed the OTS path from the manifest SHA-256, matched the Merkle root to the 80-byte header, verified its hash and proof of work, and cross-checked the block hash at this height and the header with both explorer APIs."
+    }
   },
   "author_identity_signature": null,
   "limits": [
     "Timestamps prove existence/integrity of this statement and identified snapshot; they do not independently establish authorship or transfer third-party rights.",
-    "No GPG identity signature or completed Bitcoin block verification is claimed.",
+    "No GPG identity signature is claimed. The Bitcoin header was checked using two public explorer APIs.",
     "The proof refers to the identified commit. The later commit publishing these proof files is outside its source manifest."
   ],
   "additional_response_not_used": {
@@ -116,6 +132,11 @@
       "path": "freetsa-tsa.pem",
       "sha256": "8bfb0305bb64e2571ca507552ef3245cb1c2fee8728e0ff8689225081ea13467",
       "size": 2273
+    },
+    {
+      "path": "authorship-manifest.json.ots",
+      "sha256": "91c08e36a2b80cdb96e54bd8227d04ed56c1d7c0cca532b1b42a75389d297d19",
+      "size": 1273
     }
   ]
 }

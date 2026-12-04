@@ -25,7 +25,7 @@
 | --- | --- |
 | DigiCert RFC 3161 | Проверены подпись, хэш манифеста и nonce запроса; 15.10.2026 12:14:06 UTC |
 | FreeTSA RFC 3161 | Проверены подпись, хэш и nonce по опубликованным сертификатам; 15.10.2026 12:14:07 UTC |
-| OpenTimestamps Alice, Bob и Finney | Три читаемые квитанции календарей для одного хэша; **подтверждение блока Bitcoin ожидается** |
+| OpenTimestamps Alice, Bob и Finney | Исходные квитанции сохранены. Квитанция Alice обновлена до [блока Bitcoin 971575](https://blockstream.info/block/00000000000000000001e601c85661769129f3ef49e05f3546ed68f2dfca294b) (2026-10-15 13:04:10 UTC) |
 | Подпись личности автора | Подпись GPG или иная проверка личности автора не заявляется |
 
 Проверка также отвергла изменённые байты манифеста. Дополнительный ответ Sectigo
@@ -69,16 +69,12 @@ openssl ts -verify -queryfile authorship-manifest.tsq \
   -CAfile freetsa-ca.pem -untrusted freetsa-tsa.pem
 ```
 
-Для OpenTimestamps можно посмотреть квитанцию, а позже обновить рабочую копию:
+4 декабря 2026 года мы пересчитали путь от SHA-256 манифеста до корня Меркла, хеш заголовка блока и его proof of work. Blockstream и mempool.space вернули одинаковый заголовок на высоте 971575. Хеш, время и 80 байт заголовка приведены в [результате проверки](verification.json). Для независимой проверки с помощью OpenTimestamps и синхронизированного узла Bitcoin Core выполните команды ниже.
 
 ```sh
-ots --no-cache info authorship-manifest.json.ots.alice
-cp authorship-manifest.json.ots.alice /tmp/aliro-authorship.ots
-ots --no-cache upgrade /tmp/aliro-authorship.ots
-ots --no-cache verify -f authorship-manifest.json /tmp/aliro-authorship.ots
+ots --no-cache info authorship-manifest.json.ots
+ots --no-cache verify -f authorship-manifest.json authorship-manifest.json.ots
 ```
 
-Для окончательной проверки нужен настроенный источник проверенных Bitcoin-блоков.
-Квитанция со статусом pending или успешная отправка запроса ещё не подтверждает
-блок. При проверке исходников сравните SHA-256 `SOURCE_MANIFEST.json` указанного
+При проверке исходников сравните SHA-256 `SOURCE_MANIFEST.json` указанного
 коммита с манифестом депонирования, затем его файловые хэши — с файлами снимка.
