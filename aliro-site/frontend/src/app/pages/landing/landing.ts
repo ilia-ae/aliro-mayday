@@ -605,12 +605,12 @@ interface ComparisonRow {
                     <div id="evidence" class="source-evidence" aria-labelledby="evidence-title">
                         <h3 id="evidence-title">{{ 'source.evidence.title' | translate }}</h3>
                         <section class="deposit-entry" aria-labelledby="deposit-december">
-                            <h4 id="deposit-december">{{ 'source.evidence.december.date' | translate }} · <a href="https://github.com/ilia-ae/aliro-mayday/tree/7c1a83604c4a840ab2b3a5470791e858dc040684">7c1a836</a></h4>
+                            <h4 id="deposit-december">{{ 'source.evidence.december.date' | translate }} · <a href="https://github.com/ilia-ae/aliro-mayday/tree/7c1a83604c4a840ab2b3a5470791e858dc040684" target="_blank" rel="noopener noreferrer">7c1a836</a></h4>
                             <p>{{ 'source.evidence.december.timestamp' | translate }}</p>
                             <p>{{ 'source.evidence.december.bitcoin' | translate }}</p>
                             <p class="evidence-links">
                                 <a class="evidence-download" href="/proofs/aliro-snapshot-2026-12-04.zip" download>{{ 'source.evidence.download' | translate }} ↓</a>
-                                <a [href]="decemberEvidenceGuide()">{{ 'source.evidence.verify' | translate }} →</a>
+                                <a [href]="decemberEvidenceGuide()" target="_blank" rel="noopener noreferrer">{{ 'source.evidence.verify' | translate }} →</a>
                                 <a href="/proofs/aliro-snapshot-2026-12-04.zip.sha256">{{ 'source.evidence.archive_checksum' | translate }}</a>
                             </p>
                         </section>
