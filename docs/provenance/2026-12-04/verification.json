@@ -1,0 +1,69 @@
+{
+  "format": "mayday.snapshot-proof-verification",
+  "format_version": 1,
+  "service": "https://deposit.mayday.software/",
+  "snapshot_commit": "7c1a83604c4a840ab2b3a5470791e858dc040684",
+  "credit": "Mayday / Ilia Arestov",
+  "manifest_sha256": "69da2fa6828dc31f52ea418a2f3a259daf02b0f39fdb57a99e326c791c9606a9",
+  "verified_rfc3161": [
+    {
+      "provider": "digicert",
+      "timestamp_utc": "2026-12-04T12:04:49Z",
+      "signature_digest_and_nonce_verified": true,
+      "changed_manifest_rejected": true
+    },
+    {
+      "provider": "freetsa",
+      "timestamp_utc": "2026-12-04T12:04:49Z",
+      "signature_digest_and_nonce_verified": true,
+      "changed_manifest_rejected": true
+    }
+  ],
+  "opentimestamps": {
+    "calendars": [
+      "alice",
+      "bob",
+      "finney"
+    ],
+    "status": "pending_bitcoin_attestation",
+    "bitcoin_block_verified": false,
+    "proof": "authorship-manifest.json.ots"
+  },
+  "files": [
+    {
+      "path": "authorship-manifest.json",
+      "size": 1882,
+      "sha256": "69da2fa6828dc31f52ea418a2f3a259daf02b0f39fdb57a99e326c791c9606a9"
+    },
+    {
+      "path": "authorship-manifest.json.ots",
+      "size": 565,
+      "sha256": "69d050b96b401e18cc0e5ea110e9f0c32e28f6e76fd11910c894819fffde7389"
+    },
+    {
+      "path": "authorship-manifest.json.tsr.digicert",
+      "size": 6006,
+      "sha256": "306203f215435f0d6f3a0c818672e595fbfde8ea7a8426631dcd4383d47dc52a"
+    },
+    {
+      "path": "authorship-manifest.json.tsr.freetsa",
+      "size": 4643,
+      "sha256": "e417ab3d613caa024d261f10e00d7c44f38ee4ebbac29ea9b2756ff1d0d0a782"
+    },
+    {
+      "path": "authorship-manifest.tsq",
+      "size": 69,
+      "sha256": "1c84fe136778193cbb9a24a0f70a2427fc30af77a39c9f24431b88c674245a90"
+    },
+    {
+      "path": "freetsa-ca.pem",
+      "size": 2833,
+      "sha256": "2151b61137ffa86bf664691ba67e7da0b19f98c758e3d228d5d8ebf27e044438"
+    },
+    {
+      "path": "freetsa-tsa.pem",
+      "size": 2273,
+      "sha256": "8bfb0305bb64e2571ca507552ef3245cb1c2fee8728e0ff8689225081ea13467"
+    }
+  ]
+}

@@ -11,7 +11,8 @@ Russian translations use `.ru.md` or `README.ru.md`.
 | License scopes, commercial use and third-party exceptions | [Licensing](licensing.md) | [Русский](licensing.ru.md) |
 | Contribution rights, acceptance and PR process | [Contributing](../CONTRIBUTING.md) | [Русский](../CONTRIBUTING.ru.md) |
 | Project-original authorship and upstream credits | [Authorship](../AUTHORS.md) | [Русский](../AUTHORS.ru.md) |
-| Snapshot timestamps and independent verification | [Evidence](provenance/2026-10-15/README.md) | [Русский](provenance/2026-10-15/README.ru.md) |
+| Snapshot timestamps and independent verification · 4 December 2026 | [Evidence](provenance/2026-12-04/README.md) | [Русский](provenance/2026-12-04/README.ru.md) |
+| Snapshot timestamps and independent verification · 15 October 2026 | [Evidence](provenance/2026-10-15/README.md) | [Русский](provenance/2026-10-15/README.ru.md) |
 | SDK setup, build, update and rollback | [Firmware guide](../aliro-esp32/README.md) | [Русский](../aliro-esp32/README.ru.md) |
 | GPIO, NFC SPI, display and buttons | [Wiring](wiring.md) | [Русский](wiring.ru.md) |
 | Relay wiring, GPIO4 example and Telegram notifications | [Setup guide](access-integrations.md) | [Русский](access-integrations.ru.md) |

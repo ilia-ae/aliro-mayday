@@ -11,7 +11,8 @@
 | Области лицензий, коммерческое использование и сторонние исключения | [Licensing](licensing.md) | [Лицензирование](licensing.ru.md) |
 | Права на вклады, согласие и порядок PR | [Contributing](../CONTRIBUTING.md) | [Участие в проекте](../CONTRIBUTING.ru.md) |
 | Авторство собственного материала и сторонние авторы | [Authorship](../AUTHORS.md) | [Авторство](../AUTHORS.ru.md) |
-| Временные метки снимка и независимая проверка | [Evidence](provenance/2026-10-15/README.md) | [Подтверждения](provenance/2026-10-15/README.ru.md) |
+| Временные метки снимка и независимая проверка · 4 декабря 2026 | [Evidence](provenance/2026-12-04/README.md) | [Подтверждения](provenance/2026-12-04/README.ru.md) |
+| Временные метки снимка и независимая проверка · 15 октября 2026 | [Evidence](provenance/2026-10-15/README.md) | [Подтверждения](provenance/2026-10-15/README.ru.md) |
 | SDK, сборка, обновление и возврат | [Firmware](../aliro-esp32/README.md) | [Прошивка](../aliro-esp32/README.ru.md) |
 | Пины, NFC SPI, дисплей и кнопки | [Wiring](wiring.md) | [Подключение](wiring.ru.md) |
 | Подключение реле, пример GPIO4 и уведомления Telegram | [Setup guide](access-integrations.md) | [Настройка](access-integrations.ru.md) |

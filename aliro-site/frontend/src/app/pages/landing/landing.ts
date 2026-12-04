@@ -604,6 +604,17 @@ interface ComparisonRow {
                     </div>
                     <div id="evidence" class="source-evidence" aria-labelledby="evidence-title">
                         <h3 id="evidence-title">{{ 'source.evidence.title' | translate }}</h3>
+                        <section class="deposit-entry" aria-labelledby="deposit-december">
+                            <h4 id="deposit-december">{{ 'source.evidence.december.date' | translate }} · <a href="https://github.com/ilia-ae/aliro-mayday/tree/7c1a83604c4a840ab2b3a5470791e858dc040684">7c1a836</a></h4>
+                            <p>{{ 'source.evidence.december.timestamp' | translate }}</p>
+                            <p>{{ 'source.evidence.december.bitcoin' | translate }}</p>
+                            <p class="evidence-links">
+                                <a class="evidence-download" href="/proofs/aliro-snapshot-2026-12-04.zip" download>{{ 'source.evidence.download' | translate }} ↓</a>
+                                <a [href]="decemberEvidenceGuide()">{{ 'source.evidence.verify' | translate }} →</a>
+                                <a href="/proofs/aliro-snapshot-2026-12-04.zip.sha256">{{ 'source.evidence.archive_checksum' | translate }}</a>
+                            </p>
+                        </section>
+                        <h4>{{ 'source.evidence.october' | translate }}</h4>
                         <div class="evidence-grid">
                         <div class="evidence-copy">
                         <p class="evidence-intro">{{ 'source.evidence.lede' | translate }}</p>
@@ -2220,6 +2231,9 @@ interface ComparisonRow {
                 background: var(--bg-elevated);
                 scroll-margin-top: 6rem;
             }
+            .source-evidence h4 { margin: 1.25rem 0 0.75rem; font-size: 1.125rem; }
+            .deposit-entry { border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
+            .deposit-entry > p { max-width: 68ch; line-height: 1.7; }
             .evidence-grid {
                 display: grid;
                 grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
@@ -2775,6 +2789,9 @@ export class LandingPage {
     );
     readonly sourceContributingUrl = computed(() =>
         `https://github.com/ilia-ae/aliro-mayday/blob/main/CONTRIBUTING${this.language.lang() === 'ru' ? '.ru' : ''}.md`
+    );
+    readonly decemberEvidenceGuide = computed(() =>
+        `https://github.com/ilia-ae/aliro-mayday/blob/main/docs/provenance/2026-12-04/README${this.language.lang() === 'ru' ? '.ru' : ''}.md`
     );
     readonly sourceEvidenceUrl = computed(() =>
         `https://github.com/ilia-ae/aliro-mayday/blob/main/docs/provenance/2026-10-15/README${this.language.lang() === 'ru' ? '.ru' : ''}.md`

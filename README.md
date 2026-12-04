@@ -29,6 +29,14 @@ Run the actual interface with sample data: `cd aliro-esp32/data` → `bun run de
 
 ## Snapshot timestamp evidence
 
+### 4 December 2026 · [`7c1a836`](https://github.com/ilia-ae/aliro-mayday/tree/7c1a83604c4a840ab2b3a5470791e858dc040684)
+
+DigiCert and FreeTSA verified the snapshot date. Three OpenTimestamps calendar receipts are included. Bitcoin confirmation is pending.
+
+[Verify this snapshot](docs/provenance/2026-12-04/README.md) · [Download ZIP](https://aliro.mayday.software/proofs/aliro-snapshot-2026-12-04.zip)
+
+### 15 October 2026
+
 **DigiCert + FreeTSA (RFC 3161): verified.** OpenTimestamps links the manifest to [Bitcoin block 971575](https://blockstream.info/block/00000000000000000001e601c85661769129f3ef49e05f3546ed68f2dfca294b).
 The evidence identifies snapshot [`24e218e`](https://github.com/ilia-ae/aliro-mayday/tree/24e218ef1ea83dafd47447e0393ddd5cd949ccaa)
 dated 15 October 2026, credited to **Mayday / Ilia Arestov**.

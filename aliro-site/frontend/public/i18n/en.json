@@ -452,6 +452,12 @@
         "licensing": "License v1.1 and permitted uses",
         "contributing": "Contributing and authorship",
         "evidence": {
+            "december": {
+                "date": "4 December 2026",
+                "timestamp": "DigiCert and FreeTSA confirmed that the manifest existed by 12:04:49 UTC. It identifies the commit and an index of 2,475 files in the public repository.",
+                "bitcoin": "Three OpenTimestamps calendars issued receipts. Bitcoin confirmation for this snapshot is pending."
+            },
+            "october": "15 October 2026",
             "title": "Source snapshot deposit",
             "snapshot": "15 October 2026 source snapshot",
             "verified": "Two independent services timestamped this snapshot. Their signatures and the file digest have been verified.",

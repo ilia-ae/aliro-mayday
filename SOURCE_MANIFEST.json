@@ -72,11 +72,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "c446a5bfb9edadda502ad80c7dac6728912d46e2ab7470b3ac9da8cab0f36ac9"
+      "sha256": "1890f86e8694fa124a9d8562151baf1ae246734d21233f3d19f46634e7387767"
     },
     {
       "path": "README.ru.md",
-      "sha256": "b09aa83a8f839cc2bcb98147d458df38a5a83cdef453ecf837028ae8617aa310"
+      "sha256": "f1e5d804b2102ec4bc239498939c5416ac4ffb55e4693b7f056714209a48aa79"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -100,11 +100,11 @@
     },
     {
       "path": "aliro-esp32/README.md",
-      "sha256": "b56df9517cd4a7c0f52521d843240630bf6f19ee0c276343a3c3741ce1299c0e"
+      "sha256": "717ba8f91d89e98f92abe4ee5d644ff3d0ef02dfc9027a331e0c6ffb90ff5e0f"
     },
     {
       "path": "aliro-esp32/README.ru.md",
-      "sha256": "6e03d09287ddd3607bf5853d50dba2fed5b015d1382c476d0d8d418d2d3d0e91"
+      "sha256": "c2365cf51e9648cde249e8dde73e0fcb1bc23e229d7165bc00a77e64623b6353"
     },
     {
       "path": "aliro-esp32/VERIFY_FIXES.md",
@@ -8528,11 +8528,11 @@
     },
     {
       "path": "aliro-site/README.md",
-      "sha256": "9492876386d8a1d16ba668d69854e55a5a27c98d0e83a6f4d7df5ad28cb53939"
+      "sha256": "8d76d1373ad687eefc90b71c7bf4d8f86485726689722804a4839eaa5e4ccfb4"
     },
     {
       "path": "aliro-site/README.ru.md",
-      "sha256": "4c5cd09bc70310c9183b667e52ba67b3fbfbc5ed616db45739006fabbb763459"
+      "sha256": "42c1538d247eec44cf37bf47d3c83327eba8c83cfcd676ec27b5b1b410b1f18f"
     },
     {
       "path": "aliro-site/frontend/.gitignore",
@@ -8572,7 +8572,7 @@
     },
     {
       "path": "aliro-site/frontend/e2e/landing-layout.spec.ts",
-      "sha256": "b765f411d4a6482f083f4ed3db786f95a624e482efe6d04c1fa41e3a864215b7"
+      "sha256": "aee19ba96c8bd530016b425a35bedb69bcaf0a32208c3f21e022261fe440c208"
     },
     {
       "path": "aliro-site/frontend/e2e/links.spec.ts",
@@ -8620,7 +8620,7 @@
     },
     {
       "path": "aliro-site/frontend/public/_headers",
-      "sha256": "295c149c009e0080f33d4331ab208719c900f0db878742e228db76d8a477edcf"
+      "sha256": "ac532556b8400de943e7dd58af75a432afc0b9e3c0ba5f46cafc793192c2d046"
     },
     {
       "path": "aliro-site/frontend/public/apple-touch-icon.png",
@@ -8632,11 +8632,11 @@
     },
     {
       "path": "aliro-site/frontend/public/i18n/en.json",
-      "sha256": "feb00fdf55bbf45280a9415ccad6ef30034d9ccbb7349ea5bdfe4572076a4227"
+      "sha256": "c6ac3c5b7e8a101322e3c2780ada83d42f713fc530923a74cb3ca161d8b27e94"
     },
     {
       "path": "aliro-site/frontend/public/i18n/ru.json",
-      "sha256": "5d9aa94bf0582175afc57ca23032f77c8a192bd3be8a0031e31c6e7cccb7b189"
+      "sha256": "ba7783ab7a8be98e4a2040203561563975d9b78f719c0c95612c45f9bfbb9685"
     },
     {
       "path": "aliro-site/frontend/public/icon-192.png",
@@ -8727,6 +8727,14 @@
       "sha256": "472c23277db39d5bafc0820a69e6b012043b2cbb98a286458627506b3dca0808"
     },
     {
+      "path": "aliro-site/frontend/public/proofs/aliro-snapshot-2026-12-04.zip",
+      "sha256": "5a6af81cb41289916674909260cabc4cb6c277577dc1ebf7544a04eec250eb4f"
+    },
+    {
+      "path": "aliro-site/frontend/public/proofs/aliro-snapshot-2026-12-04.zip.sha256",
+      "sha256": "536d7f129afa15add84bb4867605823a016d405e8c1d17769446a3165f5cc25c"
+    },
+    {
       "path": "aliro-site/frontend/public/robots.txt",
       "sha256": "b2c2e4237f5fa9ab541b9ad2afcb1d3dec285792edcff623eb52b5d0a82e512c"
     },
@@ -8764,7 +8772,7 @@
     },
     {
       "path": "aliro-site/frontend/src/app/pages/landing/landing.ts",
-      "sha256": "272cdcb2008aceddbbfcf44298f0995eb1f320f14a70a054a563ee4f09149a91"
+      "sha256": "319ff37c5f36edaf6180c3406473f0b658e99630682554e7fd23a53123ba6b1b"
     },
     {
       "path": "aliro-site/frontend/src/app/pages/landing/relay-shopping.ts",
@@ -8936,11 +8944,11 @@
     },
     {
       "path": "docs/README.md",
-      "sha256": "d1d4508ec02fae8993b7f92e2de708e1dbe4985d7f78c064a1b1186dc247851a"
+      "sha256": "ac123a5c8a17c94bd0bb5700635f9e0f1779ba49b208eae18b81dd0b81bdb27d"
     },
     {
       "path": "docs/README.ru.md",
-      "sha256": "7c062a52673d66ecb95a414a87768d5d891a96f3683af7cf329e9d6f51cd3186"
+      "sha256": "081896cba89e8c408380e6d926ca098ed2e4dc3d1219e9bab5acf6169866123e"
     },
     {
       "path": "docs/access-integrations.md",
@@ -9089,6 +9097,46 @@
     {
       "path": "docs/provenance/2026-10-15/verification.json",
       "sha256": "92bc1434da2bf82a5235be19c5e206eaa257d84815b2e3aa1120347077b7dd62"
+    },
+    {
+      "path": "docs/provenance/2026-12-04/README.md",
+      "sha256": "58daa156cb71a7406d7b83f29093deb2b582e95c60146d81a35fb1caa3f955fb"
+    },
+    {
+      "path": "docs/provenance/2026-12-04/README.ru.md",
+      "sha256": "323040e5eeaf682deba0a42f5acf454c07c6743a5d5b86d0228c1e3b758e2fba"
+    },
+    {
+      "path": "docs/provenance/2026-12-04/authorship-manifest.json",
+      "sha256": "69da2fa6828dc31f52ea418a2f3a259daf02b0f39fdb57a99e326c791c9606a9"
+    },
+    {
+      "path": "docs/provenance/2026-12-04/authorship-manifest.json.ots",
+      "sha256": "69d050b96b401e18cc0e5ea110e9f0c32e28f6e76fd11910c894819fffde7389"
+    },
+    {
+      "path": "docs/provenance/2026-12-04/authorship-manifest.json.tsr.digicert",
+      "sha256": "306203f215435f0d6f3a0c818672e595fbfde8ea7a8426631dcd4383d47dc52a"
+    },
+    {
+      "path": "docs/provenance/2026-12-04/authorship-manifest.json.tsr.freetsa",
+      "sha256": "e417ab3d613caa024d261f10e00d7c44f38ee4ebbac29ea9b2756ff1d0d0a782"
+    },
+    {
+      "path": "docs/provenance/2026-12-04/authorship-manifest.tsq",
+      "sha256": "1c84fe136778193cbb9a24a0f70a2427fc30af77a39c9f24431b88c674245a90"
+    },
+    {
+      "path": "docs/provenance/2026-12-04/freetsa-ca.pem",
+      "sha256": "2151b61137ffa86bf664691ba67e7da0b19f98c758e3d228d5d8ebf27e044438"
+    },
+    {
+      "path": "docs/provenance/2026-12-04/freetsa-tsa.pem",
+      "sha256": "8bfb0305bb64e2571ca507552ef3245cb1c2fee8728e0ff8689225081ea13467"
+    },
+    {
+      "path": "docs/provenance/2026-12-04/verification.json",
+      "sha256": "2652b0a09294e9c9d4a61bec2799b18c210a28b5ed467d4400db9e20447f2a84"
     },
     {
       "path": "docs/public-source-review-2026-10-13.json",
@@ -9864,7 +9912,7 @@
     },
     {
       "path": "scripts/verify-public-source.py",
-      "sha256": "063584e439413a3227b01abb48ae83e448ac8890edb15d0a6357ab19ed2b9318"
+      "sha256": "b254690c1e737b5d3a3ed0b7753ae27f7db190006792f796092ed90fbfad36a2"
     },
     {
       "path": "smartkey-esp32-patch/README.md",

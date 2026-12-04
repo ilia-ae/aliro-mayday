@@ -24,6 +24,7 @@ CURRENT_DOCS = (
     "docs/demo-stand.md", "docs/demo-stand.ru.md",
     "docs/controller-ui-debug.md", "docs/controller-ui-debug.ru.md",
     "docs/provenance/2026-10-15/README.md", "docs/provenance/2026-10-15/README.ru.md",
+    "docs/provenance/2026-12-04/README.md", "docs/provenance/2026-12-04/README.ru.md",
     "docs/wiring.ru.md", "docs/wiring.md",
     "docs/access-integrations.md", "docs/access-integrations.ru.md",
     "docs/samsung-bench-preparation-2026-10-14.ru.md",

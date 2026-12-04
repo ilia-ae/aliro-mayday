@@ -36,6 +36,14 @@ DoorLock, хранением в NVS и локальным управлением
 
 ## Подтверждения снимка исходников
 
+### 4 декабря 2026 · [`7c1a836`](https://github.com/ilia-ae/aliro-mayday/tree/7c1a83604c4a840ab2b3a5470791e858dc040684)
+
+DigiCert и FreeTSA подтвердили дату снимка. Получены три квитанции OpenTimestamps. Ожидается подтверждение Bitcoin.
+
+[Проверить снимок](../docs/provenance/2026-12-04/README.ru.md) · [Скачать ZIP](https://aliro.mayday.software/proofs/aliro-snapshot-2026-12-04.zip)
+
+### 15 октября 2026
+
 **DigiCert + FreeTSA (RFC 3161): проверены.** OpenTimestamps связывает манифест с [блоком Bitcoin 971575](https://blockstream.info/block/00000000000000000001e601c85661769129f3ef49e05f3546ed68f2dfca294b).
 Доказательства относятся к снимку [`24e218e`](https://github.com/ilia-ae/aliro-mayday/tree/24e218ef1ea83dafd47447e0393ddd5cd949ccaa)
 от 15 октября 2026 с подписью **Mayday / Ilia Arestov**.

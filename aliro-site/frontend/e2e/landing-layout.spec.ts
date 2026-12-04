@@ -57,6 +57,13 @@ for (const lang of ['en', 'ru']) {
         expect(xml).toContain('Mayday / Ilia Arestov');
         expect(xml).toContain('971575');
         await expect(evidence).toContainText('971575');
+        const december = evidence.locator('section[aria-labelledby="deposit-december"]');
+        await expect(december).toContainText(lang === 'ru' ? '4 декабря 2026' : '4 December 2026');
+        await expect(december).toContainText(lang === 'ru' ? 'ожидается' : 'pending');
+        await expect(december.getByText('7c1a836')).toHaveAttribute('href', /\/tree\/7c1a83604c4a840ab2b3a5470791e858dc040684$/);
+        const guide = lang === 'ru' ? 'README.ru.md' : 'README.md';
+        await expect(december.locator(`a[href$="/2026-12-04/${guide}"]`)).toBeVisible();
+        await expect(december.locator('a[download]')).toHaveAttribute('href', '/proofs/aliro-snapshot-2026-12-04.zip');
         await expect(evidence).toContainText('DigiCert');
         const contact = page.locator('#contact');
         await expect(contact.locator('a[href="https://github.com/ilia-ae/aliro-mayday/issues"]')).toBeVisible();

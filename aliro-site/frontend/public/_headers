@@ -23,6 +23,11 @@
   Content-Disposition: attachment; filename="aliro-snapshot-2026-10-15-bitcoin.zip"
   Cache-Control: no-cache
 
+/proofs/aliro-snapshot-2026-12-04.zip
+  Content-Type: application/zip
+  Content-Disposition: attachment; filename="aliro-snapshot-2026-12-04.zip"
+  Cache-Control: no-cache
+
 /proofs/*.sha256
   Content-Type: text/plain; charset=utf-8
   Cache-Control: no-cache
