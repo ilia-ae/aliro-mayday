@@ -59,7 +59,7 @@ for (const lang of ['en', 'ru']) {
         await expect(evidence).toContainText('971575');
         const december = evidence.locator('section[aria-labelledby="deposit-december"]');
         await expect(december).toContainText(lang === 'ru' ? '4 декабря 2026' : '4 December 2026');
-        await expect(december).toContainText('Bitcoin 978747');
+        await expect(december).toContainText(lang === 'ru' ? 'блок Bitcoin 978747' : 'Bitcoin block 978747');
         await expect(december.getByText('7c1a836')).toHaveAttribute('href', /\/tree\/7c1a83604c4a840ab2b3a5470791e858dc040684$/);
         const guide = lang === 'ru' ? 'README.ru.md' : 'README.md';
         await expect(december.locator(`a[href$="/2026-12-04/${guide}"]`)).toBeVisible();

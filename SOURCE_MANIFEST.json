@@ -8572,7 +8572,7 @@
     },
     {
       "path": "aliro-site/frontend/e2e/landing-layout.spec.ts",
-      "sha256": "1e74be73c458098bb6765d6ccc713c84dde76a810fb6587f686ecc682955fab7"
+      "sha256": "eec89e41709a032735c290d02ac30a25cec08ab92add3f1614e80f52bdef721f"
     },
     {
       "path": "aliro-site/frontend/e2e/links.spec.ts",
