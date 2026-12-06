@@ -609,9 +609,9 @@ interface ComparisonRow {
                             <p>{{ 'source.evidence.december.timestamp' | translate }}</p>
                             <p>{{ 'source.evidence.december.bitcoin' | translate }}</p>
                             <p class="evidence-links">
-                                <a class="evidence-download" href="/proofs/aliro-snapshot-2026-12-04.zip" download>{{ 'source.evidence.download' | translate }} ↓</a>
+                                <a class="evidence-download" href="/proofs/aliro-snapshot-2026-12-04-bitcoin.zip" download>{{ 'source.evidence.download' | translate }} ↓</a>
                                 <a [href]="decemberEvidenceGuide()" target="_blank" rel="noopener noreferrer">{{ 'source.evidence.verify' | translate }} →</a>
-                                <a href="/proofs/aliro-snapshot-2026-12-04.zip.sha256">{{ 'source.evidence.archive_checksum' | translate }}</a>
+                                <a href="/proofs/aliro-snapshot-2026-12-04-bitcoin.zip.sha256">{{ 'source.evidence.archive_checksum' | translate }}</a>
                             </p>
                         </section>
                         <h4>{{ 'source.evidence.october' | translate }}</h4>

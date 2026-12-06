@@ -31,9 +31,9 @@
 
 ### 4 декабря 2026 · [`7c1a836`](https://github.com/ilia-ae/aliro-mayday/tree/7c1a83604c4a840ab2b3a5470791e858dc040684)
 
-DigiCert и FreeTSA подтвердили дату снимка. Получены три квитанции OpenTimestamps. Ожидается подтверждение Bitcoin.
+DigiCert и FreeTSA подтвердили дату снимка. OpenTimestamps подтверждает, что отпечаток манифеста зафиксирован в [блоке Bitcoin 978747](https://blockstream.info/block/00000000000000000001432e7e8d3d364b5db62cdfbcea06c27d1138bd750aca).
 
-[Проверить снимок](docs/provenance/2026-12-04/README.ru.md) · [Скачать ZIP](https://aliro.mayday.software/proofs/aliro-snapshot-2026-12-04.zip)
+[Проверить снимок](docs/provenance/2026-12-04/README.ru.md) · [Скачать ZIP](https://aliro.mayday.software/proofs/aliro-snapshot-2026-12-04-bitcoin.zip)
 
 ### 15 октября 2026
 

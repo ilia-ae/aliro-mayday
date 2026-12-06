@@ -25,9 +25,68 @@
       "bob",
       "finney"
     ],
-    "status": "pending_bitcoin_attestation",
-    "bitcoin_block_verified": false,
-    "proof": "authorship-manifest.json.ots"
+    "status": "verified_bitcoin_attestation",
+    "bitcoin_block_verified": true,
+    "proof": "authorship-manifest.json.bitcoin.ots",
+    "original_receipt": "authorship-manifest.json.ots",
+    "block": {
+      "network": "Bitcoin mainnet",
+      "height": 978747,
+      "hash": "00000000000000000001432e7e8d3d364b5db62cdfbcea06c27d1138bd750aca",
+      "header_time_utc": "2026-12-04T12:29:52Z",
+      "merkle_root": "3b2f1a82643c25a283891c6d2b58ffa064dd35bdad750ff9ba7d49fb73ae193f",
+      "header_hex": "0020242469bf3ac9bd588768f55573bef24f73c756d9510c0f0b010000000000000000003f19ae73fb497dbaf90f75adbd35dd64a0ff582b6d1c8983a2253c64821a2f3b40b2126ba3f0011769d73ac0",
+      "verified_at_utc": "2026-12-06T04:42:57+00:00",
+      "verified_confirmations": 6,
+      "confirmation_headers": [
+        {
+          "height": 978748,
+          "hash": "0000000000000000000066b5165a7ac94ad00ad56186e2388223995d46d57f97",
+          "header_hex": "00c00520ca0a75bd38117dc206eabcdf2cb65d4b363d8d7e2e43010000000000000000000d279c6e2f768f81458a61b62d23901eef77e7231c395a19d8e35cf1a703b463eab3126ba3f001178dae70be"
+        },
+        {
+          "height": 978749,
+          "hash": "00000000000000000001d931d64ee9a7fd59f5314b823fc24a594105f3ad332d",
+          "header_hex": "00c08f23977fd5465d99238238e28661d50ad04ac97a5a16b5660000000000000000000053bf43d43aa2d2c87e6565ff6d77630363ba32f6919c3b91a741061ec8c0b5b855b4126ba3f001175cd551e7"
+        },
+        {
+          "height": 978750,
+          "hash": "00000000000000000001ee265afc5f2dc5d8a3e4b58aab603b2d889bce82d108",
+          "header_hex": "00a0fb222d33adf30541594ac23f824b31f559fda7e94ed631d901000000000000000000666e16b974952be63f3880a6cecc4158377d16d8f9981bb5f0d370cb2e95425c42b5126ba3f0011774e3607c"
+        },
+        {
+          "height": 978751,
+          "hash": "0000000000000000000036cac226845d72df1fbc642bf965985705b27bf48ae4",
+          "header_hex": "0080a62c08d182ce9b882d3b60ab8ab5e4a3d8c52d5ffc5a26ee0100000000000000000076c8d8c12e0c553b4a93b7b05f91b8e08bc76e0b0234ebfae6159df8f98b4f1f15b7126ba3f001172b4b289e"
+        },
+        {
+          "height": 978752,
+          "hash": "00000000000000000001bc5d92d53a5f905828ea7eb80a133baf4a62d8c105c5",
+          "header_hex": "00c0a835e48af47bb205579865f92b64bc1fdf725d8426c2ca3600000000000000000000c1c12104af8cbdf37e4582b2b5e76bb95ad8119e4ac1f4c8a7b4d7a4657817fcc9ba126ba3f00117b5467a89"
+        }
+      ],
+      "explorer_apis": [
+        "https://blockstream.info/api",
+        "https://mempool.space/api"
+      ],
+      "method": "Recomputed the OpenTimestamps path from the SHA-256 of the manifest to the block Merkle root. Matched six consecutive mainnet block headers by height from both explorer APIs and checked their hashes, links and proof of work."
+    },
+    "additional_verified_blocks": [
+      {
+        "height": 978750,
+        "hash": "00000000000000000001ee265afc5f2dc5d8a3e4b58aab603b2d889bce82d108",
+        "header_hex": "00a0fb222d33adf30541594ac23f824b31f559fda7e94ed631d901000000000000000000666e16b974952be63f3880a6cecc4158377d16d8f9981bb5f0d370cb2e95425c42b5126ba3f0011774e3607c",
+        "merkle_root": "5c42952ecb70d3f0b51b98f9d8167d375841cccea680383fe62b9574b9166e66",
+        "header_time_utc": "2026-12-04T12:42:42Z"
+      },
+      {
+        "height": 978770,
+        "hash": "000000000000000000004739a932e6d2de5f13d8f85b950af47d9fbdef54741d",
+        "header_hex": "00008024f292ea5cd4c3d8fbd8032e3b6fc252e99b81db62a0ee01000000000000000000f3bde6117d4e3f37fe9d7cb9d606fe1a00e690e0fcca98b604901600b2a9e6369ef3126ba3f001174af0bcec",
+        "merkle_root": "36e6a9b200169004b698cafce090e6001afe06d6b97c9dfe373f4e7d11e6bdf3",
+        "header_time_utc": "2026-12-04T17:08:46Z"
+      }
+    ]
   },
   "files": [
     {
@@ -64,6 +123,11 @@
       "path": "freetsa-tsa.pem",
       "size": 2273,
       "sha256": "8bfb0305bb64e2571ca507552ef3245cb1c2fee8728e0ff8689225081ea13467"
+    },
+    {
+      "path": "authorship-manifest.json.bitcoin.ots",
+      "size": 3637,
+      "sha256": "ec59d53932aeee6123122b1b146bbbf6958d42751c75ee4f58c2d711c0c82c1f"
     }
   ]
 }

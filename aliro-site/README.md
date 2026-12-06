@@ -39,7 +39,7 @@ The source section separates code/documentation links from licensing. Its
 deposit card summarises the existing 15 October proof package and links to
 [deposit.mayday](https://deposit.mayday.software/). The updated package includes the original receipts and the proof for Bitcoin block 971575. EN/RU summary SVGs are presentation assets.
 
-The [4 December snapshot](https://github.com/ilia-ae/aliro-mayday/blob/main/docs/provenance/2026-12-04/README.md) is listed alongside October. Its two timestamps are verified and Bitcoin confirmation is pending.
+The [4 December snapshot](https://github.com/ilia-ae/aliro-mayday/blob/main/docs/provenance/2026-12-04/README.md) is listed alongside October. Its two timestamps and the OpenTimestamps proof for Bitcoin block 978747 are verified.
 
 The panel header identifies the controller. The ordinary UI uses its existing
 Reader ID and also receives the diagnostics view; simulation controls remain

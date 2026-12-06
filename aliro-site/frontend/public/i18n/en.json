@@ -455,7 +455,7 @@
             "december": {
                 "date": "4 December 2026",
                 "timestamp": "DigiCert and FreeTSA confirmed that the manifest existed by 12:04:49 UTC. It identifies the commit and an index of 2,475 files in the public repository.",
-                "bitcoin": "Three OpenTimestamps calendars issued receipts. Bitcoin confirmation for this snapshot is pending."
+                "bitcoin": "All three calendars confirmed the snapshot. The earliest anchor is Bitcoin block 978747. The updated ZIP contains the proof and block headers."
             },
             "october": "15 October 2026",
             "title": "Source snapshot deposit",
